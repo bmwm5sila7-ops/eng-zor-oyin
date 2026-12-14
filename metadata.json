@@ -1,0 +1,6 @@
+{
+  "name": "ESCAPE ROOM ONLINE",
+  "description": "Uchta sirli 3D xonadan iborat realistik brauzer kvest o'yini — kalitlar, kodli qulflar, yashirin belgilar va mantiqiy jumboqlar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
